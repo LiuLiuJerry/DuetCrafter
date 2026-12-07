@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://craftsman3d.github.io/DuetCrafter/">Project Page</a> ·
-  <a href="https://craftsman3d.github.io/DuetCrafter/assets/papers/Duetcrafter_arxiv_camera_ready.pdf">Paper</a> ·
+  <a href="https://liuliujerry.github.io/DuetCrafter-project/">Project Page</a> ·
+  <a href="https://liuliujerry.github.io/DuetCrafter-project/assets/papers/Duetcrafter_arxiv_camera_ready.pdf">Paper</a> ·
   <a href="https://youtu.be/HslldzJWxtU">Video</a>
 </p>
 
@@ -48,6 +48,6 @@ If you use DuetCrafter in your research, please cite our paper.
   title  = {{DuetCrafter}: Agentic Hybrid {3D} Modeling with Geometric Tools for High-Fidelity Mesh Generation},
   author = {Liu, Jiarui and Li, Weiyu and Chen, Xiao and Wang, Zihao and Liu, Jiazheng and Tan, Ping},
   year   = {2026},
-  url    = {https://craftsman3d.github.io/DuetCrafter/}
+  url    = {https://liuliujerry.github.io/DuetCrafter-project/}
 }
 ```
