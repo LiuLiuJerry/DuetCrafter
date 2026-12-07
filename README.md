@@ -3,7 +3,7 @@
 <h1 align="center"><strong>Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation</strong></h1>
 
 <p align="center">
-  Jiarui Liu · Weiyu Li · Xiao Chen · Zihao Zhang · Jiazheng Liu · Ping Tan<sup>†</sup><br>
+  Jiarui Liu · Weiyu Li · Xiao Chen · Zihao Wang · Jiazheng Liu · Ping Tan<sup>†</sup><br>
   <em>† Corresponding author</em>
 </p>
 
@@ -46,7 +46,7 @@ If you use DuetCrafter in your research, please cite our paper.
 ```bibtex
 @misc{liu2026duetcrafter,
   title  = {{DuetCrafter}: Agentic Hybrid {3D} Modeling with Geometric Tools for High-Fidelity Mesh Generation},
-  author = {Liu, Jiarui and Li, Weiyu and Chen, Xiao and Zhang, Zihao and Liu, Jiazheng and Tan, Ping},
+  author = {Liu, Jiarui and Li, Weiyu and Chen, Xiao and Wang, Zihao and Liu, Jiazheng and Tan, Ping},
   year   = {2026},
   url    = {https://craftsman3d.github.io/DuetCrafter/}
 }
