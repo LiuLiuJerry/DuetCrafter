@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <title>DuetCrafter — Faceted D</title>
+  <defs>
+    <linearGradient id="surface" x1="15" y1="32" x2="83" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD492"/>
+      <stop offset=".38" stop-color="#FF9330"/>
+      <stop offset=".75" stop-color="#D85B11"/>
+      <stop offset="1" stop-color="#963609"/>
+    </linearGradient>
+    <linearGradient id="mesh" x1="72" y1="27" x2="125" y2="141" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39E4F5"/>
+      <stop offset="1" stop-color="#0085B3"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="28" y1="35" x2="53" y2="121" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5D9"/>
+      <stop offset="1" stop-color="#FFDA9A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 19H88L115 28L137 48L147 80L136 109L113 131L85 141H52L61 111H78L96 104L108 92L112 79L107 65L93 54L78 50H61Z" fill="url(#mesh)" fill-opacity=".16" stroke="url(#mesh)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 19L78 50L115 28L93 54L137 48L107 65L147 80L112 79L136 109L108 92L113 131L96 104L85 141L78 111L52 141M52 19L78 50" stroke="url(#mesh)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 19C32 17 18 24 16 42C13 62 22 69 22 79C22 93 13 102 16 118C19 135 34 142 52 141C63 140 70 134 70 125C70 113 59 111 56 100C53 89 53 71 56 60C59 48 71 43 70 32C70 24 62 20 51 19Z" fill="url(#surface)"/>
+  <path d="M48 26C31 25 23 33 24 47C25 60 31 68 31 79C31 94 24 107 27 117C30 126 37 131 48 132" stroke="url(#highlight)" stroke-width="2.7" stroke-linecap="round" opacity=".9"/>
+</svg>

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duetcrafter"
+version = "0.1.0"
+description = "Agentic hybrid 3D modeling with multiview generation and geometric assembly"
+license = "Apache-2.0 AND MIT AND LicenseRef-Tencent-Hunyuan-3D-2.1 AND LicenseRef-Tencent-Hunyuan-FlashVDM"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md"]
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2,<3", "numpy", "Pillow", "trimesh", "scipy", "fast-simplification>=0.2,<0.3", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+assembly = ["opencv-python-headless", "open3d", "scikit-image"]
+
+[project.scripts]
+duetcrafter = "duetcrafter.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+duetcrafter = ["prompts/*.md", "prompts/*.json", "decomposition_rules/*.md", "lightweight/tool_descriptions/*.md", "pipelines.yaml"]

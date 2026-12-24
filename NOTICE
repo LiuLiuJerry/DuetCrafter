@@ -1,0 +1,61 @@
+DuetCrafter
+Copyright 2026 DuetCrafter contributors.
+
+Original DuetCrafter code is licensed under Apache-2.0. Modified third-party
+portions retain their upstream terms. See THIRD_PARTY_LICENSES.md and the
+corresponding source-file notices for scope, source links and license texts.
+
+DuetCrafter is an independent project. Tencent is not affiliated with,
+associated with, sponsoring or endorsing DuetCrafter.
+
+Step1X-3D
+Geometry model and inference code adapted from stepfun-ai/Step1X-3D.
+Licensed under Apache-2.0.
+
+Hugging Face Diffusers / FLUX-derived transformer blocks
+Copyright 2024 The HuggingFace Team. All rights reserved.
+Copyright 2025 Black Forest Labs, The HuggingFace Team and The InstantX Team. All rights reserved.
+Licensed under Apache-2.0.
+
+Hunyuan3D 2.1
+Copyright (C) 2024 THL A29 Limited, a Tencent company. All rights reserved.
+Copyright (C) 2025 Tencent. All rights reserved.
+The historical copyright statement is retained from the adapted source.
+Tencent Hunyuan 3D 2.1 is licensed under the Tencent Hunyuan 3D 2.1 Community License Agreement, Copyright © 2025 Tencent. All Rights Reserved. The trademark rights of “Tencent Hunyuan” are owned by Tencent or its affiliate.
+
+FlashVDM
+Copyright (C) 2025 Tencent. All rights reserved.
+Tencent Hunyuan FlashVDM is licensed under the Tencent Hunyuan FlashVDM  Community License Agreement, Copyright © 2025 Tencent. All Rights Reserved. The trademark rights of “Tencent Hunyuan” are owned by Tencent or its affiliate.
+
+TRELLIS.2 and O-Voxel
+Copyright (c) Microsoft Corporation.
+Licensed under MIT. The complete notice is retained in texture_pipeline.py
+and THIRD_PARTY_LICENSES.md.
+
+Procedura
+Copyright (c) 2026 The Procedura Authors.
+MIT-licensed design reference for the session bridge.
+
+BiRefNet
+Copyright (c) 2024 ZhengPeng.
+MIT-licensed architecture loaded from the external checkpoint directory.
+
+BRIA RMBG-2.0
+Pretrained background-removal weights from briaai/RMBG-2.0, built on BiRefNet.
+BRIA identifies these weights as CC BY-NC 4.0 for non-commercial use;
+commercial use requires a separate agreement with BRIA. The architecture's
+MIT license does not replace the weight terms. See THIRD_PARTY_LICENSES.md.
+
+Swin Transformer
+Copyright (c) 2021 Microsoft.
+MIT-licensed backbone source retained in the external background-model files.
+
+PVT
+Apache-2.0 backbone source retained in the external background-model files.
+
+DINOv2
+Geometry reference-image conditioning uses DINOv2 materials under Apache-2.0.
+
+DINOv3
+DINOv3 materials are provided by Meta under the DINOv3 License.
+The texture image-conditioning adapter uses a separately supplied DINOv3 backbone.

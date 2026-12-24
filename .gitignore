@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+runs/
+models/
+/ckpts/
+*.local.json
+tests/
+src/tests/

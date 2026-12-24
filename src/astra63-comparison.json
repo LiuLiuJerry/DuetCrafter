@@ -1,0 +1,224 @@
+{
+  "figure": "astra63-comparison.png",
+  "renderer": "Blender 4.2.3 / Cycles GPU",
+  "render_size": [
+    1536,
+    1536
+  ],
+  "samples": 96,
+  "geometry_policy": "Original exported geometry and UVs; Jinchai procedural materials use a reference-guided richer palette",
+  "framing": "Front orthographic, identical projected-bounds fitting rule and studio lighting",
+  "column_headings": [
+    "Reference",
+    "Astra-6.3 direct modeling",
+    "DuetCrafter (Astra-6.3 as base model)"
+  ],
+  "cases": [
+    {
+      "example": "jinchai",
+      "ours_pipeline": "lightweight",
+      "agent_model": "gpt-6.3-astra",
+      "reference_sha256": "b4ffe174b03d0f42ac281b1d6f4134a45a4fa50a7f2a3d5ea909a748d2178e50",
+      "original_input_verified": true,
+      "saved_result_status": "review_limit_reached",
+      "ours_run_id": "37133fe8259942029bf8ed0a1eaff799",
+      "meshes": {
+        "astra": {
+          "sha256": "9f82931de888571ccb62b834eb429d7436e3ce40ab35e61415d2bda2b704e352"
+        },
+        "ours": {
+          "sha256": "d1b80360df9fafac5eddc957688cd5bba74016c569fca068670104e7de8fb103"
+        }
+      },
+      "renders": {
+        "astra": {
+          "images": {
+            "rgb_front.png": "5604452330c79976662a22146a022d3ea0db9886485137df9db5024a9dbfb744",
+            "clay_front.png": "e0f6bcd854e04c6871b255a1e848bff1ffcf4e9e88686e353f70e5c09ef1c73b"
+          },
+          "elapsed_seconds": 29.89268811326474
+        },
+        "ours": {
+          "images": {
+            "rgb_front.png": "13690c06c319a2e97b52163ccaa1ed2f0b71c68944ce216cd099845413444334",
+            "clay_front.png": "1751c4019b192f26902b69b7d3482db5b429bb497e26344d28a9425d0a77d684"
+          },
+          "elapsed_seconds": 36.436386668123305,
+          "source_vertex_color_materials": {
+            "gold_girdle": "Procedural Gold | Metallic",
+            "lotus_buckle": "Procedural Gold | Metallic",
+            "right_belt_drop": "Procedural Gold | Metallic",
+            "middle_belt_drop": "Procedural Gold | Metallic",
+            "left_belt_drop": "Procedural Gold | Metallic",
+            "right_gold_leaf_drop": "Procedural Gold | Metallic",
+            "jade_necklace": "Procedural Gold | Metallic",
+            "pearl_necklace": "Procedural Gold | Metallic",
+            "right_blossom_pin": "Procedural Gold | Metallic",
+            "right_comb_drop_1": "Procedural Gold | Metallic",
+            "right_comb_drop_2": "Procedural Gold | Metallic",
+            "left_blossom_pin": "Procedural Gold | Metallic",
+            "left_comb_drop_1": "Procedural Gold | Metallic",
+            "left_comb_drop_2": "Procedural Gold | Metallic",
+            "lotus_comb": "Procedural Gold | Metallic",
+            "right_earring": "Procedural Gold | Metallic",
+            "left_earring": "Procedural Gold | Metallic",
+            "jade_check_paddle": "Procedural Gold | Metallic"
+          },
+          "vertex_color_encoding": "Authored sRGB decoded once to linear RGB",
+          "vertex_color_conversion_max_error": 0.0,
+          "procedural_palette": {
+            "jade_srgb": [
+              10,
+              128,
+              58
+            ],
+            "deep_jade_srgb": [
+              5,
+              87,
+              35
+            ],
+            "gold_srgb": [
+              184,
+              123,
+              22
+            ],
+            "gold_metallic": 0.65,
+            "ribbon_saturation": 1.4,
+            "ribbon_value": 0.5,
+            "ribbon_opacity_multiplier": 1.7
+          },
+          "procedural_material_adjustments": {
+            "right_mint_ribbon": {
+              "kind": "emerald silk"
+            },
+            "right_seafoam_ribbon": {
+              "kind": "emerald silk"
+            },
+            "right_gold_ribbon": {
+              "kind": "antique gold silk"
+            },
+            "left_mint_ribbon": {
+              "kind": "emerald silk"
+            },
+            "left_seafoam_ribbon": {
+              "kind": "emerald silk"
+            },
+            "left_gold_ribbon": {
+              "kind": "antique gold silk"
+            },
+            "gold_girdle": {
+              "jade_vertices": 288,
+              "gold_vertices": 14349
+            },
+            "lotus_buckle": {
+              "jade_vertices": 1766,
+              "gold_vertices": 1950
+            },
+            "right_belt_drop": {
+              "jade_vertices": 648,
+              "gold_vertices": 1634
+            },
+            "middle_belt_drop": {
+              "jade_vertices": 972,
+              "gold_vertices": 3384
+            },
+            "left_belt_drop": {
+              "jade_vertices": 648,
+              "gold_vertices": 1634
+            },
+            "right_gold_leaf_drop": {
+              "jade_vertices": 0,
+              "gold_vertices": 1866
+            },
+            "jade_necklace": {
+              "jade_vertices": 6642,
+              "gold_vertices": 7682
+            },
+            "pearl_necklace": {
+              "jade_vertices": 0,
+              "gold_vertices": 8434
+            },
+            "right_blossom_pin": {
+              "jade_vertices": 0,
+              "gold_vertices": 1152
+            },
+            "right_comb_drop_1": {
+              "jade_vertices": 648,
+              "gold_vertices": 1560
+            },
+            "right_comb_drop_2": {
+              "jade_vertices": 648,
+              "gold_vertices": 1560
+            },
+            "left_blossom_pin": {
+              "jade_vertices": 0,
+              "gold_vertices": 1152
+            },
+            "left_comb_drop_1": {
+              "jade_vertices": 648,
+              "gold_vertices": 1560
+            },
+            "left_comb_drop_2": {
+              "jade_vertices": 648,
+              "gold_vertices": 1560
+            },
+            "lotus_comb": {
+              "jade_vertices": 1254,
+              "gold_vertices": 12313
+            },
+            "right_earring": {
+              "jade_vertices": 162,
+              "gold_vertices": 1742
+            },
+            "left_earring": {
+              "jade_vertices": 162,
+              "gold_vertices": 1742
+            },
+            "jade_check_paddle": {
+              "jade_vertices": 2116,
+              "gold_vertices": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "example": "charactor10",
+      "ours_pipeline": "classic",
+      "agent_model": "gpt-6.3-astra",
+      "reference_sha256": "3f5d78d7c68e13e74aa42aedc14b192d9125b65e1690d6fdfda7c6b1a896977d",
+      "original_input_verified": true,
+      "saved_result_status": "complete_with_issues",
+      "ours_run_id": "2180cf26727244d7b6f32d9b01468e21",
+      "meshes": {
+        "astra": {
+          "sha256": "21442abe294c20a6d020a8087b0409ec017d7e6c147fae1f84aa8d45eddce423"
+        },
+        "ours": {
+          "sha256": "35eb61276a24cb13d19688e0d460a172dafeb64e74ada7b851c1f90eccd97ff4"
+        }
+      },
+      "renders": {
+        "astra": {
+          "images": {
+            "rgb_front.png": "6d5a0630fbe489f4b8e1ff3bf5a743a6c76df5c6e6b8839cdcf38570bf0785f1",
+            "clay_front.png": "a6afde4836cea070b9767df68571129b36713554ed67b239879608bcf7401ed7"
+          },
+          "elapsed_seconds": 21.922090040054172
+        },
+        "ours": {
+          "images": {
+            "rgb_front.png": "394e90723d3e083be8fe37f6eec74aea51cdba9c407f3cd08f39168f396f663e",
+            "clay_front.png": "c2322e7c009a187fc041e61c6a66e45dd7c382f9c9b75e2b95e37f23e03af639"
+          },
+          "elapsed_seconds": 20.45816233335063
+        }
+      }
+    }
+  ],
+  "figure_sha256": "c5482d87a50454ade0c292dca3f9e767940bd50415fc1f0adf77b74d6b16a1be",
+  "figure_size": [
+    3692,
+    1556
+  ]
+}

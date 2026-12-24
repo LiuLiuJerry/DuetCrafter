@@ -1,0 +1,171 @@
+{
+  "name": "Format example for an ornamented pillar with a separate cap, a wrap, and repeated pendants",
+  "root": "base",
+  "root_reason": "largest",
+  "nodes": [
+    {
+      "id": "base",
+      "name": "Base",
+      "level": "L0",
+      "description": "Independent entity. Main supporting base with an actual slot at the top that receives the pillar.",
+      "physical_type": "rigid",
+      "deformable": false,
+      "deformation_reason": "The rigid structure allows whole-part placement only.",
+      "shape_class": "regular",
+      "shape_reason": "A few simple primitives describe the base plate and slot.",
+      "generation_orientation": "standard",
+      "group": null,
+      "requirements": []
+    },
+    {
+      "id": "support",
+      "name": "Regular shaft of the ornamented pillar",
+      "level": "L0",
+      "description": "The shaft and steps insert into the base and support the wrap and two pendants. The separate removable cap seats on the top peg. Exclude the cap and all other listed attachments.",
+      "physical_type": "rigid",
+      "deformable": false,
+      "deformation_reason": "The rigid supporting part retains its local shape.",
+      "shape_class": "regular",
+      "shape_reason": "The regular shaft and coaxial steps are expressible as a few surfaces of revolution. The sculpted capital belongs to a separate node.",
+      "generation_orientation": "standard",
+      "group": null,
+      "requirements": [
+        "Keep the entire shaft and exclude the removable support_cap."
+      ]
+    },
+    {
+      "id": "support_cap",
+      "name": "Complex capital of the ornamented pillar",
+      "level": "L1",
+      "description": "Independently mounted ornamental cap with an exposed socket rim around the shaft peg and a visible assembly seam. Include all sculpted leaves. Exclude the shaft and other attachments.",
+      "physical_type": "rigid",
+      "deformable": false,
+      "deformation_reason": "The carved stone component retains its shape and only moves as a whole.",
+      "shape_class": "irregular",
+      "shape_reason": "The capital retains complex relief leaves and freeform surfaces, so use native geometry for it and procedural geometry for the regular shaft.",
+      "generation_orientation": "standard",
+      "group": null,
+      "requirements": [
+        "Preserve the complete three-dimensional ornamentation of this region and its lower mating face. Generate only this component.",
+        "Infer hidden mating details conservatively and preserve continuity of the outline between shaft and capital."
+      ]
+    },
+    {
+      "id": "pendant_a",
+      "name": "First pendant",
+      "level": "L1",
+      "description": "Independent entity. A complete leaf-shaped metal pendant with a local attachment at its top. Exclude the pillar and wrap.",
+      "physical_type": "rigid",
+      "deformable": false,
+      "deformation_reason": "The metal part retains its shape.",
+      "shape_class": "irregular",
+      "shape_reason": "The leaf has complex freeform curvature and raised relief.",
+      "generation_orientation": "standard",
+      "group": "pendants",
+      "requirements": [
+        "Keep the complete pendant and its top loop. Exclude parts listed separately."
+      ]
+    },
+    {
+      "id": "pendant_b",
+      "name": "Second pendant",
+      "level": "L1",
+      "description": "Independent entity. A matching full pendant on the opposite side. Reuse pendant_a geometry and assemble this instance independently.",
+      "physical_type": "rigid",
+      "deformable": false,
+      "deformation_reason": "Rigid metal, like the canonical source.",
+      "shape_class": "irregular",
+      "shape_reason": "It has the same complex freeform surface as pendant_a.",
+      "generation_orientation": "standard",
+      "group": "pendants",
+      "requirements": []
+    },
+    {
+      "id": "cover",
+      "name": "Outer wrap",
+      "level": "L1",
+      "description": "Independent entity. A soft cylindrical wrap of uniform thickness around the middle of the pillar. Its upper edge obstructs access to the attachment area. Keep the openings for protruding pendants and exclude the pillar and pendants.",
+      "physical_type": "soft",
+      "deformable": true,
+      "deformation_reason": "The soft material allows bounded local ARAP adjustment where visible penetration is confirmed.",
+      "shape_class": "regular",
+      "shape_reason": "Sweep a constant rectangular section around the shaft with the two measured gaps for pendant mounts.",
+      "generation_orientation": "standard",
+      "group": null,
+      "requirements": [
+        "Preserve both openings and exclude the separately listed pillar and pendants."
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "parent": "base",
+      "child": "support",
+      "connection_type": "slot",
+      "slot_receiver": "parent",
+      "relation": "Insert the lower end of the shaft into the actual slot in the top of the base. Annotate both complete actual contact surfaces later."
+    },
+    {
+      "parent": "support",
+      "child": "support_cap",
+      "connection_type": "slot",
+      "slot_receiver": "child",
+      "relation": "Seat the socket of the removable cap over the exposed top peg of the shaft. Annotate the full mating surfaces of the peg and socket."
+    },
+    {
+      "parent": "support",
+      "child": "pendant_a",
+      "connection_type": "hang",
+      "slot_receiver": null,
+      "relation": "Connect the top loop to the local attachment on the pillar and leave the pendant outside the wrap. The directional loop contact suffices for a hang edge. Inspect every actual supported attachment location."
+    },
+    {
+      "parent": "support",
+      "child": "pendant_b",
+      "connection_type": "hang",
+      "slot_receiver": null,
+      "relation": "Attach the second pendant at its actual local attachment on the opposite side. Local contact with the original pendant shape suffices for a hang edge. Place it independently and check all supported contacts."
+    },
+    {
+      "parent": "support",
+      "child": "cover",
+      "connection_type": "fit",
+      "slot_receiver": null,
+      "relation": "The inside of the wrap conforms to the middle of the shaft. Retain the exposed ends and pendant openings. Keep the shaft and pendants from penetrating the wrap. The full containing space, wrap contour, and openings need to match, which requires fit."
+    }
+  ],
+  "groups": [
+    {
+      "id": "pendants",
+      "members": [
+        "pendant_a",
+        "pendant_b"
+      ],
+      "canonical": "pendant_a",
+      "kind": "identical",
+      "axis": "x",
+      "note": "This example shares geometry when there is evidence of matching shape. In an actual task, establish identical geometry from the references and place and scale members independently."
+    }
+  ],
+  "assembly_precedence": [
+    {
+      "before": "pendant_a",
+      "after": "cover",
+      "reason": "The upper wrap obstructs access near the attachment point. Finish the pendant contact checks before mounting the wrap."
+    },
+    {
+      "before": "pendant_b",
+      "after": "cover",
+      "reason": "The wrap also obstructs access to the second interface. Complete its placement and contact checks first."
+    }
+  ],
+  "observations": [
+    "This example illustrates the schema and field relationships. Derive the actual parts, count, shapes, physical properties, and connections from the supplied subject.",
+    "In an actual task, use original and the complete reference views. Return empty lists when sharing or coverage precedence has no evidence.",
+    "Node order defines build_order, with parents and canonicals first and all assembly_precedence constraints satisfied. Leave numerical bbox, size, and pose out of organization planning.",
+    "The separate support_cap has a visible socket and mounting seam. No internal topology-driven subdivision is needed.",
+    "The wrap uses procedural geometry and retains local deformation for fit. The sculpted cap needs native 3D for its freeform relief.",
+    "For each of front, back, left, and right, record supported entities and corresponding node IDs, newly added nodes, occlusion, and uncertainty. Inspect features first revealed at the back or sides. Actual assessments require the current reference images.",
+    "For each node, record counterpart IDs, the absence of an independent counterpart, or insufficient evidence, with supporting views. Pendant_a and pendant_b are identical independent instances. Reassess all instances on each task."
+  ]
+}

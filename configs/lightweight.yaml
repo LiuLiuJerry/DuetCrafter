@@ -1,0 +1,9 @@
+agent:
+  model: gpt-6.3
+pipeline: lightweight
+decomposition_level: 1
+assembly:
+  arap:
+    mode: all  # image_annotation | 3d_annotation | all
+reviewer:
+  max_rounds: 3

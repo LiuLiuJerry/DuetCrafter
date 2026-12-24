@@ -1,0 +1,7 @@
+{
+  "assembly_batch_size": 3,
+  "final_renderer": "assembly",
+  "assembly_contact_regions": true,
+  "assembly_visual_arap": true,
+  "part_image_max_concurrency": 5
+}

@@ -1,0 +1,16 @@
+classic:
+  planning:
+    routing_policy: fidelity_first
+  generation:
+    target: neural_and_procedural
+  assembly:
+    strategy: structured
+
+
+lightweight:
+  planning:
+    routing_policy: procedural_first
+  generation:
+    target: neural_only
+  assembly:
+    strategy: agent_script
